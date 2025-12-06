@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quote Saver — Dark</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <main class="wrap" role="main">
+    <header class="header">
+      <div class="brand">💬</div>
+      <div>
+        <h1 class="title">Quote Saver</h1>
+        <p class="subtitle">Type a quote, save it !</p>
+      </div>
+    </header>
+
+    <section class="card">
+      <form id="quoteForm" class="form" autocomplete="off" aria-label="Add a new quote">
+        <label for="quoteInput" class="sr-only">Quote</label>
+        <input id="quoteInput" name="quote" class="input" type="text" placeholder="Type an inspirational quote…" />
+        <div class="controls">
+          <button id="addBtn" class="btn primary" type="submit">Add Quote</button>
+          <button id="clearAllBtn" class="btn ghost" type="button">Clear All</button>
+        </div>
+      </form>
+
+      <hr class="divider" />
+
+      <h2 class="section-title">Saved Quotes</h2>
+      <ul id="quotesList" class="quotes" aria-live="polite">
+        <!-- JS will render <li class="quote-item"> elements here -->
+        <li class="empty">No quotes yet — add one above!</li>
+      </ul>
+    </section>
+
+    
+  </main>
+  <script src="script.js"></script>
+    <script src="local.js"></script>
+</body>
+</html>
